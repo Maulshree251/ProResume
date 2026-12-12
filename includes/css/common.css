@@ -1,0 +1,243 @@
+/* ==========================================================================
+   Pro Resume - Global Stylesheet & Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Colours */
+  --color-primary: #176CE9;
+  --color-primary-border: #1776E9;
+  --color-primary-dark: #0F4596;
+  --color-footer-bar: #0D4494;
+  --color-bg-light: #F3F8FC;
+  --color-bg-blue-soft: #ABD1FC;
+  --color-bg-badge-light: #CFE4FD;
+  --color-bg-white: #FFFFFF;
+  --color-bg-dark: #000205;
+  --color-text-black: #000000;
+  --color-text-nav: #282828;
+  --color-text-body: #595959;
+  --color-text-muted: #707070;
+  --color-text-footer: #D0D0D0;
+  --color-text-white: #FFFFFF;
+  --color-line-grey: #787878;
+
+  /* Typography */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-badge: 6px;
+  --radius-card-sm: 10px;
+  --radius-outcomes: 13px;
+  --radius-card-lg: 20px;
+  --radius-pill: 22px;
+  --radius-btn: 30px;
+  --radius-ai-card: 159px;
+  --radius-round: 50%;
+
+  /* Shadows */
+  --shadow-header-mobile: 0 0 6px rgba(0, 0, 0, 0.11);
+  --shadow-stat: 0 0 14px #176CE9;
+  --shadow-badge-soft: 0 0 13.7px rgba(23, 108, 233, 0.25);
+  --shadow-card-primary: 0 0 23.8px rgba(0, 0, 0, 0.12);
+  --shadow-card-secondary: 0 4px 4px rgba(0, 0, 0, 0.25);
+  --shadow-review-card: 0 5px 25.1px rgba(0, 0, 0, 0.25);
+  --shadow-ai-card: -3px 0 8.6px rgba(0, 0, 0, 0.08);
+
+  /* Layout */
+  --container-max: 1240px;
+  --section-pad-y: 80px;
+  --section-pad-x: 20px;
+}
+
+/* ==========================================================================
+   BASE RESET & GLOBAL UTILITIES
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: var(--color-text-body);
+  background-color: var(--color-bg-white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+blockquote,
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container-max) + 40px);
+  margin-inline: auto;
+  padding-inline: var(--section-pad-x);
+}
+
+.text-accent {
+  color: var(--color-primary);
+}
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 15.5px;
+  min-height: 30px;
+  font-family: var(--font-primary);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  border-radius: var(--radius-badge);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 40px;
+  color: var(--color-text-black);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 22px;
+  min-height: 46px;
+  font-family: var(--font-primary);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: var(--radius-btn);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-white);
+  gap: 6px;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-icon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+/* Global Brand Logo Component */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.brand-logo-icon {
+  width: 32px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.brand-logo-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.brand-pro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 71px;
+  height: 36px;
+  background-color: var(--color-primary);
+  color: var(--color-text-white);
+  font-family: var(--font-primary);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 28px;
+  border-radius: var(--radius-badge);
+}
+
+.brand-resume {
+  font-family: var(--font-primary);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 28px;
+  color: var(--color-text-black);
+}
+
+/* Mobile Logo Scale */
+@media (max-width: 540px) {
+  .brand-logo-icon {
+    width: 21px;
+    height: 32px;
+  }
+
+  .brand-pro {
+    width: 45px;
+    height: 22px;
+    font-size: 18px;
+    border-radius: var(--radius-sm);
+  }
+
+  .brand-resume {
+    font-size: 18px;
+    line-height: 29px;
+  }
+}

@@ -1,22 +1,22 @@
 <?php
 $ai_reason_cards = [
   [
-    'icon'  => 'assets/icons/link.svg',
+    'icon'  => 'includes/assets/icons/link.svg',
     'title' => 'Context Matters',
     'text'  => 'AI can\'t understand why your experience matters or how it connects to the job you\'re targeting',
   ],
   [
-    'icon'  => 'assets/icons/robot.svg',
+    'icon'  => 'includes/assets/icons/robot.svg',
     'title' => 'Your True Voice',
     'text'  => 'Templates create cold, robotic text that fails to capture your brand and confidence.',
   ],
   [
-    'icon'  => 'assets/icons/people.svg',
+    'icon'  => 'includes/assets/icons/people.svg',
     'title' => 'Strategic Positioning',
     'text'  => 'AI doesn’t know how to frame your strengths to make you stand out in a competitive pool',
   ],
   [
-    'icon'  => 'assets/icons/adaptability.svg',
+    'icon'  => 'includes/assets/icons/adaptability.svg',
     'title' => 'Ultimate Adaptability',
     'text'  => 'Templates can’t adjust your story to different roles, industries, or growth stages',
   ],

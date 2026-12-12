@@ -3,6 +3,7 @@
   <section class="footer-cta-section" aria-labelledby="footer-cta-heading">
     <div class="container">
       <div class="footer-cta-card">
+        <img src="includes/assets/icons/cta-bg-waves.svg" alt="" class="footer-cta-bg" aria-hidden="true">
         <div class="footer-cta-content">
           <h2 id="footer-cta-heading" class="footer-cta-title">
             RECRUITERS IGNORING YOU?<br>
@@ -19,7 +20,7 @@
         </div>
 
         <div class="footer-cta-visual">
-          <img src="assets/images/cta-resume-preview.svg" alt="Resume preview samples" class="cta-preview-img">
+          <img src="includes/assets/images/cta-resume-preview.svg" alt="Resume preview samples" class="cta-preview-img">
         </div>
       </div>
     </div>
@@ -30,7 +31,7 @@
     <div class="container footer-grid">
       <div class="footer-brand-col">
         <a href="index.php" class="brand-logo" aria-label="Pro Resume Home">
-          <img src="assets/icons/logo-mark.svg" alt="Pro Resume Logo" class="brand-logo-icon">
+          <img src="includes/assets/icons/logo-mark.svg" alt="Pro Resume Logo" class="brand-logo-icon">
           <span class="brand-logo-text">
             <span class="brand-pro">Pro</span>
             <span class="brand-resume">RESUME</span>
@@ -47,37 +48,37 @@
           <ul class="footer-links-list">
             <li>
               <a href="index.php" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Home</span>
               </a>
             </li>
             <li>
               <a href="#about-us" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>About us</span>
               </a>
             </li>
             <li>
               <a href="#what-you-get" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Our Services</span>
               </a>
             </li>
             <li>
               <a href="#pricing" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Pricing</span>
               </a>
             </li>
             <li>
               <a href="#blog" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Blog</span>
               </a>
             </li>
             <li>
               <a href="#contact" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Contact Us</span>
               </a>
             </li>
@@ -89,31 +90,31 @@
           <ul class="footer-links-list">
             <li>
               <a href="#privacy-policy" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Privacy Policy</span>
               </a>
             </li>
             <li>
               <a href="#disclaimer" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Disclaimer</span>
               </a>
             </li>
             <li>
               <a href="#refund-policy" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Refund Policy</span>
               </a>
             </li>
             <li>
               <a href="#why-choose-us" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>Why Choose us</span>
               </a>
             </li>
             <li>
               <a href="#faq" class="footer-link">
-                <img src="assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
+                <img src="includes/assets/icons/chevron-right.svg" alt="" class="footer-link-icon" aria-hidden="true">
                 <span>FAQ</span>
               </a>
             </li>
@@ -126,28 +127,28 @@
         <ul class="social-links-list">
           <li>
             <a href="#" class="social-link" aria-label="Facebook">
-              <img src="assets/icons/facebook.svg" alt="Facebook">
+              <img src="includes/assets/icons/facebook.svg" alt="Facebook">
             </a>
           </li>
           <li>
             <a href="#" class="social-link" aria-label="Twitter">
-              <img src="assets/icons/twitter.svg" alt="Twitter">
+              <img src="includes/assets/icons/twitter.svg" alt="Twitter">
             </a>
           </li>
           <li>
             <a href="#" class="social-link" aria-label="LinkedIn">
-              <img src="assets/icons/linkedin.svg" alt="LinkedIn">
+              <img src="includes/assets/icons/linkedin.svg" alt="LinkedIn">
             </a>
           </li>
           <li>
             <a href="#" class="social-link" aria-label="Youtube">
-              <img src="assets/icons/youtube.svg" alt="Youtube">
+              <img src="includes/assets/icons/youtube.svg" alt="Youtube">
             </a>
           </li>
         </ul>
       </div>
     </div>
-    <img src="assets/icons/footer-accent.svg" alt="" class="footer-accent-img" aria-hidden="true">
+    <img src="includes/assets/icons/footer-accent.svg" alt="" class="footer-accent-img" aria-hidden="true">
   </div>
 
   <!-- Copyright Bar -->

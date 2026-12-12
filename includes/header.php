@@ -1,7 +1,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.php" class="brand-logo" aria-label="Pro Resume Home">
-      <img src="assets/icons/logo-mark.svg" alt="Pro Resume Logo" class="brand-logo-icon">
+      <img src="includes/assets/icons/logo-mark.svg" alt="Pro Resume Logo" class="brand-logo-icon">
       <span class="brand-logo-text">
         <span class="brand-pro">Pro</span>
         <span class="brand-resume">RESUME</span>
@@ -31,13 +31,13 @@
     <div class="header-actions">
       <a href="#why-choose-us" class="btn btn-outline">Why Choose us</a>
       <a href="#contact" class="btn btn-primary">
-        <img src="assets/icons/mail.svg" alt="" class="btn-icon" aria-hidden="true">
+        <img src="includes/assets/icons/mail.svg" alt="" class="btn-icon" aria-hidden="true">
         <span>Contact</span>
       </a>
     </div>
 
     <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-      <img src="assets/icons/menu.svg" alt="" aria-hidden="true">
+      <img src="includes/assets/icons/menu.svg" alt="" aria-hidden="true">
     </button>
   </div>
 </header>
